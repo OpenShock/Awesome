@@ -181,3 +181,11 @@ Have a finished (or even work in progress but generally working) project you'd l
   - Created by https://github.com/tommaier123
 - [StereoShock](https://github.com/FenFoxxx/StereoShock)
   - adapter for using TENS style pads with the shock collars used in the OpenShock project
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
